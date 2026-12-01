@@ -1,7 +1,7 @@
 # SpectroTS — AI trading education platform
 
 > **Showcase repository.** The source code is private; this page documents what the platform does and how it was built.
-> Built by [Roderick Specter](https://github.com/rodcoding123).
+> Built by [Rodrigo Specter](https://github.com/rodcoding123).
 
 SpectroTS is an AI-powered trading education platform: realistic trading simulation, an AI coach with long-term memory, and gamified progression, in one product. The first full version was built **solo in five days** using an autonomous Claude Code build loop.
 
@@ -67,4 +67,4 @@ flowchart LR
 
 ---
 
-Reach me through my [GitHub profile](https://github.com/rodcoding123) or Upwork.
+New projects go through **[Outfight](https://outfight.studio)**: [outfight.studio](https://outfight.studio) · rod@outfight.studio
